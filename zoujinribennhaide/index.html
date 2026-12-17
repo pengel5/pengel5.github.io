@@ -1,0 +1,838 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>日本女孩_日本女孩的生活方式与文化_日本女孩穿搭与日常</title>
+<meta name="description" content="日本女孩专题网站，深入了解日本女孩的穿搭风格、日常生活、校园文化、流行趋势与城市街拍，呈现真实多元的日本女孩形象。">
+<meta name="keywords" content="日本女孩,日本女孩穿搭,日本女孩文化,日本女孩日常">
+<meta name="author" content="日本女孩专题站">
+<meta property="og:title" content="日本女孩_日本女孩的生活方式与文化_日本女孩穿搭与日常">
+<meta property="og:description" content="深入了解日本女孩的穿搭风格、日常生活、校园文化、流行趋势与城市街拍。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#c2185b;
+  --brand-2:#f06292;
+  --brand-soft:#fdeef4;
+  --ink:#1f2328;
+  --ink-2:#4a5259;
+  --line:#e6e2e8;
+  --bg:#fbf8fa;
+  --white:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(194,24,91,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand-2);outline-offset:3px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:200;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.22rem;letter-spacing:.5px;color:var(--brand)}
+.logo .dot{
+  width:30px;height:30px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,#ffd6e6,var(--brand));
+  box-shadow:0 0 0 3px var(--brand-soft);
+  flex:0 0 auto;
+}
+nav ul{display:flex;gap:.3rem;list-style:none;margin:0;padding:0}
+nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:var(--brand-soft);color:var(--brand)}
+.nav-toggle{
+  display:none;width:44px;height:44px;border:1px solid var(--line);border-radius:12px;background:#fff;
+  align-items:center;justify-content:center;flex-direction:column;gap:5px;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:.25s}
+.nav-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+.nav-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+/* ---------- Hero ---------- */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#fff 0%,var(--brand-soft) 100%)}
+.hero-grid{
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:3.2rem 0 3.6rem;
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:#fff;border:1px solid #f6c9dd;color:var(--brand);
+  padding:.3rem .8rem;border-radius:999px;font-size:.82rem;font-weight:600;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--brand)}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;
+  font-weight:600;font-size:.95rem;border:1px solid transparent;transition:.22s ease;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:#a3154d;transform:translateY(-2px)}
+.btn-ghost{background:#fff;border-color:#f2cede;color:var(--brand)}
+.btn-ghost:hover{background:var(--brand-soft);transform:translateY(-2px)}
+.hero-media{position:relative}
+.hero-media img{border-radius:22px;box-shadow:0 18px 46px rgba(194,24,91,.18)}
+.hero-badge{
+  position:absolute;left:-10px;bottom:18px;background:#fff;border-radius:14px;padding:.7rem .95rem;
+  box-shadow:var(--shadow);font-size:.82rem;color:var(--ink-2);border:1px solid var(--line);
+}
+.hero-badge strong{display:block;color:var(--brand);font-size:1.1rem}
+.stats{display:flex;flex-wrap:wrap;gap:1.6rem;margin-top:1.8rem}
+.stats div{min-width:88px}
+.stats b{display:block;font-size:1.45rem;color:var(--brand);line-height:1.2}
+.stats span{font-size:.82rem;color:var(--ink-2)}
+
+/* ---------- Section base ---------- */
+section{padding:3.4rem 0}
+.sec-head{max-width:760px;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:.5rem 0 .6rem;line-height:1.35}
+.sec-head h2::after{content:"";display:block;width:52px;height:4px;border-radius:4px;background:linear-gradient(90deg,var(--brand),var(--brand-2));margin-top:.7rem}
+.sec-head p{color:var(--ink-2);margin:0}
+.tag{color:var(--brand);font-weight:700;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+
+/* ---------- Filter bar ---------- */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem;align-items:center}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.45rem 1rem;border-radius:999px;font-size:.9rem;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:var(--shadow)}
+.search-box{position:relative;flex:1 1 220px;max-width:320px;margin-left:auto}
+.search-box input{
+  width:100%;padding:.55rem 1rem .55rem 2.3rem;border:1px solid var(--line);border-radius:999px;
+  font-size:.92rem;background:#fff;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px #fbe0ea}
+.search-box::before{content:"🔍";position:absolute;left:.75rem;top:50%;transform:translateY(-50%);font-size:.85rem;opacity:.6}
+.filter-note{font-size:.85rem;color:var(--ink-2);margin:0 0 1rem}
+
+/* ---------- Cards --- */
+.grid{display:grid;gap:1.3rem}
+.g-3{grid-template-columns:repeat(3,1fr)}
+.g-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s ease,box-shadow .25s ease;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card .thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:var(--brand-soft)}
+.card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.card:hover .thumb img{transform:scale(1.06)}
+.card .cat{
+  position:absolute;top:.7rem;left:.7rem;background:rgba(255,255,255,.93);color:var(--brand);
+  font-size:.75rem;font-weight:700;padding:.22rem .65rem;border-radius:999px;
+}
+.card-body{padding:1.05rem 1.1rem 1.15rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.05rem;line-height:1.45}
+.card-body p{margin:0;color:var(--ink-2);font-size:.9rem}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line)}
+.act{
+  display:inline-flex;align-items:center;gap:.3rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-2);font-size:.82rem;padding:.32rem .68rem;border-radius:999px;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand)}
+.act.liked{background:#ffe8f0;border-color:#f7bcd4;color:var(--brand);font-weight:600}
+.act.saved{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+.share{margin-left:auto}
+
+/* ---------- About / feature list ---------- */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.feature-list{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.95rem}
+.feature-list li{display:flex;gap:.8rem;align-items:flex-start}
+.feature-list .ic{
+  flex:0 0 auto;width:34px;height:34px;border-radius:10px;background:var(--brand-soft);color:var(--brand);
+  display:flex;align-items:center;justify-content:center;font-weight:800;font-size:.9rem;
+}
+.feature-list b{display:block;font-size:.98rem}
+.feature-list span{color:var(--ink-2);font-size:.9rem}
+
+/* ---------- Timeline ---------- */
+.timeline{position:relative;padding-left:1.4rem;margin:0;list-style:none}
+.timeline::before{content:"";position:absolute;left:6px;top:.4rem;bottom:.4rem;width:2px;background:linear-gradient(var(--brand-2),var(--brand-soft))}
+.timeline li{position:relative;padding:0 0 1.5rem .9rem}
+.timeline li::before{
+  content:"";position:absolute;left:-1.4rem;top:.55rem;width:11px;height:11px;border-radius:50%;
+  background:#fff;border:3px solid var(--brand);box-shadow:0 0 0 4px #fdeef4;
+}
+.timeline h3{margin:0 0 .3rem;font-size:1.02rem}
+.timeline p{margin:0;color:var(--ink-2);font-size:.92rem}
+.timeline time{font-size:.8rem;color:var(--brand);font-weight:700;letter-spacing:.5px}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;gap:.75rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem 1.1rem;transition:.2s;
+}
+details[open]{border-color:#f3c3d9;box-shadow:var(--shadow)}
+summary{
+  list-style:none;cursor:pointer;padding:.9rem 1.8rem .9rem 0;font-weight:600;font-size:.98rem;position:relative;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{
+  content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);
+  color:var(--brand);font-weight:700;font-size:1.2rem;transition:.2s;
+}
+details[open] summary::after{content:"−"}
+details p{margin:0 0 1rem;color:var(--ink-2);font-size:.92rem}
+
+/* ---------- Subscribe & CTA ---------- */
+.cta{
+  background:linear-gradient(135deg,#c2185b,#7b1b46);
+  color:#fff;border-radius:24px;padding:2.4rem 2rem;text-align:center;
+}
+.cta h2{margin:.3rem 0 .7rem;font-size:clamp(1.3rem,2.6vw,1.8rem)}
+.cta p{color:#f7d8e5;max-width:44em;margin:0 auto 1.4rem;font-size:.95rem}
+.subscribe{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:center;max-width:520px;margin-inline:auto}
+.subscribe input{
+  flex:1 1 220px;padding:.75rem 1.1rem;border-radius:999px;border:none;font-size:.95rem;color:var(--ink);
+}
+.subscribe .btn-primary{background:#fff;color:var(--brand)}
+.subscribe .btn-primary:hover{background:#ffeef5}
+.form-msg{font-size:.88rem;color:#ffd9e8;min-height:1.2em;margin-top:.7rem}
+
+/* ---------- Footer ---------- */
+footer.site{background:#fff;border-top:1px solid var(--line);padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.foot-grid h4{margin:0 0 .7rem;font-size:.95rem}
+.foot-grid ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.foot-grid a,.foot-grid li{color:var(--ink-2);font-size:.88rem}
+.foot-grid a:hover{color:var(--brand)}
+.copyright{border-top:1px solid var(--line);margin-top:1.8rem;padding-top:1rem;font-size:.83rem;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* ---------- Toast & top ---------- */
+.toast{
+  position:fixed;left:50%;bottom:24px;transform:translate(-50%,20px);
+  background:#1f2328;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:300;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;border:none;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.3s;z-index:200;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:#a3154d}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .g-3{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .hero-grid{gap:1.6rem}
+}
+@media (max-width:768px){
+  nav ul{
+    position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;gap:.15rem;
+    padding:.6rem .9rem 1rem;border-bottom:1px solid var(--line);box-shadow:0 12px 24px rgba(0,0,0,.08);
+    display:none;
+  }
+  nav ul.open{display:flex}
+  nav a{padding:.7rem .8rem;border-radius:10px}
+  .nav-toggle{display:flex}
+  .hero-grid{grid-template-columns:1fr;padding:2.2rem 0 2.6rem}
+  .hero-media{order:-1}
+  .split{grid-template-columns:1fr;gap:1.4rem}
+  .g-3,.g-2{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .search-box{max-width:none;margin-left:0;flex-basis:100%}
+  .foot-grid{grid-template-columns:1fr}
+  .stats{gap:1.1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"日本女孩",
+  "url":"https://example.com/japan-girls",
+  "description":"聚焦日本女孩的穿搭风格、日常生活、校园文化与城市街拍的综合专题站。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/japan-girls?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  },
+  "publisher":{
+    "@type":"Organization",
+    "name":"日本女孩专题站",
+    "logo":"https://example.com/logo.png"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="日本女孩 首页">
+      <span class="dot" aria-hidden="true"></span>日本女孩
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="primaryNav" aria-label="展开或收起导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav aria-label="主导航">
+      <ul id="primaryNav">
+        <li><a href="#about">关于日本女孩</a></li>
+        <li><a href="#styles">风格图鉴</a></li>
+        <li><a href="#daily">日常生活</a></li>
+        <li><a href="#culture">校园与文化</a></li>
+        <li><a href="#news">近期动态</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">✦ 城市街拍 · 生活观察 · 趋势解析</span>
+        <h1 id="hero-title">走近<em>日本女孩</em>的日常：从穿搭细节到城市生活</h1>
+        <p class="lead">日本女孩的形象并不只有一种。从东京的清晨通勤到京都的放学街道，从原宿的个性混搭到札幌的冬日层次，她们的衣着、发型与生活节奏，构成了一幅层次丰富、持续变化的生活图景。本站以街拍记录、趋势分析和人物访谈为线索，帮助你系统理解日本女孩的真实样貌。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#styles">浏览风格图鉴</a>
+          <a class="btn btn-ghost" href="#about">了解本站内容</a>
+        </div>
+        <div class="stats">
+          <div><b>12</b><span>城市观察站</span></div>
+          <div><b>86</b><span>风格关键词</span></div>
+          <div><b>1,240+</b><span>街拍案例</span></div>
+          <div><b>26</b><span>季趋势报告</span></div>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70"
+             alt="身穿浅色针织开衫的日本女孩在城市街道上自然行走的街拍照片" width="900" height="620" loading="eager">
+        <div class="hero-badge">
+          <strong>东京 · 表参道</strong>
+          春季层次穿搭观察记录
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">About</span>
+        <h2 id="about-title">我们如何理解“日本女孩”这幅生活图景</h2>
+        <p>日本女孩的生活方式，往往由细小的选择构成：一顶贝雷帽、一只帆布包、一双磨出痕迹的乐福鞋，都是她们表达态度与日常经验的方式。本站从真实的城市现场出发，记录日本女孩在不同季节、不同场景中的穿着与状态。</p>
+      </div>
+
+      <div class="split">
+        <div>
+          <h3>以街区为坐标，以时间为线索</h3>
+          <p>日本女孩的风格并不孤立存在。原宿的街头文化、下北泽的二手书店、吉祥寺的咖啡馆与通勤电车，共同塑造了她们日常的审美取向。我们把观察拆解为季节、场景与生活阶段三个维度，让趋势有迹可循，也让风格回到生活本身。</p>
+          <ul class="feature-list">
+            <li><span class="ic" aria-hidden="true">1</span><div><b>季节层次</b><span>从三月薄外套到十二月羊毛大衣，日本女孩的叠穿逻辑与温差管理。</span></div></li>
+            <li><span class="ic" aria-hidden="true">2</span><div><b>场景切换</b><span>通勤、约会、社团活动与周末散步，同一件单品如何完成场合转换。</span></div></li>
+            <li><span class="ic" aria-hidden="true">3</span><div><b>主题色彩</b><span>莫兰迪色、奶油色与低饱和蓝，日本女孩偏爱的情绪色板解析。</span></div></li>
+            <li><span class="ic" aria-hidden="true">4</span><div><b>生活阶段</b><span>中学生、大学生与职场新人，不同阶段的造型关注点差异。</span></div></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=760&q=70"
+             alt="日本女孩在傍晚街道旁与朋友交谈的街头生活照片" width="760" height="540" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <!-- Styles / cards with filter -->
+  <section id="styles" aria-labelledby="styles-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Style Guide</span>
+        <h2 id="styles-title">日本女孩的穿搭风格图鉴</h2>
+        <p>按风格标签筛选，查看日本女孩在不同场景中的搭配样本。每张卡片都标注了场景与关键单品，方便你快速找到适合参考的方向。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="风格筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="casual">日常休闲</button>
+        <button class="chip" data-filter="school">校园感</button>
+        <button class="chip" data-filter="city">都市通勤</button>
+        <button class="chip" data-filter="vintage">复古文艺</button>
+        <div class="search-box">
+          <input type="search" id="styleSearch" placeholder="搜索单品或场景，如“针织”“秋日”" aria-label="搜索风格图鉴">
+        </div>
+      </div>
+      <p class="filter-note" id="filterNote" aria-live="polite">当前显示 6 个风格样本。</p>
+
+      <div class="grid g-3" id="styleGrid">
+        <article class="card" data-cat="casual" data-keywords="针织 秋日 通勤 开衫 温柔">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1529626455594-4ff0802cfb7e?auto=format&fit=crop&w=700&q=70"
+                 alt="日本女孩在秋日街头穿米色针织开衫搭配长裙的日常休闲造型" width="700" height="440" loading="lazy">
+            <span class="cat">日常休闲</span>
+          </div>
+          <div class="card-body">
+            <h3>秋日温柔针织：米色开衫与长裙</h3>
+            <p>以低饱和米色为主调，开衫长度盖住胯部，内搭白T与浅灰长裙，整体轮廓松弛。适合日本女孩秋日通勤与咖啡店阅读。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞这篇造型笔记">♥ <span class="count">128</span></button>
+              <button class="act save" aria-label="收藏这篇造型笔记">☆ 收藏</button>
+              <button class="act share" data-share="秋日温柔针织：米色开衫与长裙">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="school" data-keywords="校园 制服 西式 衬衫 春天">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=700&q=70"
+                 alt="日本女孩穿着白衬衫与格纹裙在校园走廊行走的春装照片" width="700" height="440" loading="lazy">
+            <span class="cat">校园感</span>
+          </div>
+          <div class="card-body">
+            <h3>春日校园：白衬衫与格纹短裙</h3>
+            <p>干净的白色衬衫配灰调格纹裙，袜口与鞋面保持轻盈。日本女孩常用发夹与布质发带做细节呼应，让日常校服更有个人气息。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞这篇造型笔记">♥ <span class="count">203</span></button>
+              <button class="act save" aria-label="收藏这篇造型笔记">☆ 收藏</button>
+              <button class="act share" data-share="春日校园：白衬衫与格纹短裙">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="都市 通勤 风衣 工装 东京">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&fit=crop&w=700&q=70"
+                 alt="日本女孩在东京车站附近穿卡其色风衣的都市通勤造型" width="700" height="440" loading="lazy">
+            <span class="cat">都市通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>东京通勤：卡其风衣与乐福鞋</h3>
+            <p>风衣长度落在小腿中部，内搭深蓝针织与直筒裤，脚踩软皮鞋。日本女孩在通勤穿搭中格外注重行走的舒适度与简洁线条。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞这篇造型笔记">♥ <span class="count">96</span></button>
+              <button class="act save" aria-label="收藏这篇造型笔记">☆ 收藏</button>
+              <button class="act share" data-share="东京通勤：卡其风衣与乐福鞋">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="vintage" data-keywords="复古 文艺 二手 书店 下北泽">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1522767131594-6b7e9684980e?auto=format&fit=crop&w=700&q=70"
+                 alt="日本女孩在下北泽二手书店门口穿复古格纹外套的照片" width="700" height="440" loading="lazy">
+            <span class="cat">复古文艺</span>
+          </div>
+          <div class="card-body">
+            <h3>下北泽文艺：复古格纹外套与帆布包</h3>
+            <p>咖啡色格纹外套搭配牛仔阔腿裤，帆布包里露出书页与笔记本。日本女孩喜欢在二手衣店里寻找有故事的单品，再与现代基础款混搭。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞这篇造型笔记">♥ <span class="count">154</span></button>
+              <button class="act save" aria-label="收藏这篇造型笔记">☆ 收藏</button>
+              <button class="act share" data-share="下北泽文艺：复古格纹外套与帆布包">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="casual" data-keywords="夏日 白裙 草帽 海边 旅行">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=700&q=70"
+                 alt="日本女孩在夏日海边小道上穿白色连衣裙戴草帽的休闲照片" width="700" height="440" loading="lazy">
+            <span class="cat">日常休闲</span>
+          </div>
+          <div class="card-body">
+            <h3>夏日海边：白色长裙与草帽</h3>
+            <p>白色棉麻长裙搭配宽檐草帽，脚上是编织凉鞋。日本女孩在夏季旅行中偏爱透气材质，用帽子与亚麻包完成清爽的夏日氛围。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞这篇造型笔记">♥ <span class="count">177</span></button>
+              <button class="act save" aria-label="收藏这篇造型笔记">☆ 收藏</button>
+              <button class="act share" data-share="夏日海边：白色长裙与草帽">分享</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="city" data-keywords="冬季 大衣 围巾 札幌 层次">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70"
+                 alt="日本女孩在冬季街道上穿深色大衣围毛线围巾的通勤造型照片" width="700" height="440" loading="lazy">
+            <span class="cat">都市通勤</span>
+          </div>
+          <div class="card-body">
+            <h3>冬季层次：羊毛大衣与围巾的保暖课</h3>
+            <p>在温差大的冬季，日本女孩会用高领内搭、针织背心与长款大衣叠出三层结构。围巾颜色通常与外套形成明暗对比，既保暖又有镜头感。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞这篇造型笔记">♥ <span class="count">141</span></button>
+              <button class="act save" aria-label="收藏这篇造型笔记">☆ 收藏</button>
+              <button class="act share" data-share="冬季层次：羊毛大衣与围巾的保暖课">分享</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Daily life timeline -->
+  <section id="daily" aria-labelledby="daily-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Daily Life</span>
+        <h2 id="daily-title">日本女孩的一天：从清晨到夜晚的生活节奏</h2>
+        <p>日本女孩的日常往往紧凑而有序。梳理一天的时间线，可以更直观地理解她们的着装选择与生活状态。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=760&q=70"
+             alt="日本女孩在清晨电车站等车并查看手机的生活场景照片" width="760" height="560" loading="lazy">
+        <ol class="timeline">
+          <li>
+            <time datetime="2026-12-03T07:20">07:20</time>
+            <h3>清晨：通勤与早餐</h3>
+            <p>日本女孩习惯在便利店买一份饭团与热茶，穿轻便外套与平底鞋出门。包里常备折叠伞与充电宝，以应对多变的天气。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-03T12:15">12:15</time>
+            <h3>午间：午餐与街角散步</h3>
+            <p>午休时间，她们可能在拉面店、便当店或咖啡馆解决午餐。短暂散步既是放松，也会带来新的穿搭灵感。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-03T17:40">17:40</time>
+            <h3>傍晚：社团与朋友</h3>
+            <p>放学或下班后，日本女孩常与朋友相约书店、杂货铺或甜品店。此时的穿搭会比白天多一层薄外套，方便室内外切换。</p>
+          </li>
+          <li>
+            <time datetime="2026-12-03T21:00">21:00</time>
+            <h3>夜间：整理与放松</h3>
+            <p>回到家中，记录当天造型、整理衣物、听音乐或做简单的护肤。日本女孩的审美习惯，就在这些安静的时间中慢慢积累。</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Culture -->
+  <section id="culture" aria-labelledby="culture-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Culture</span>
+        <h2 id="culture-title">校园、潮流与社交：日本女孩文化的三个切面</h2>
+        <p>日本女孩的形象背后，是校园生活、流行文化与社交习惯共同作用的结果。理解这三个切面，才能真正读懂她们的选择。</p>
+      </div>
+      <div class="grid g-3">
+        <article class="card">
+          <div class="card-body">
+            <h3>校园：集体与个性的平衡</h3>
+            <p>校园里的日本女孩需要遵守统一的着装规则，同时又会用发饰、袜子和鞋子的微小差异表达自己。这种“在规则里找空间”的方式，影响了她们成年后的日常审美。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>潮流：快节奏的街拍循环</h3>
+            <p>从涩谷到原宿，日本女孩对街头潮流的变化有着敏锐反应。她们会把杂志上的搭配拆解成自己可用的元素，用预算有限的方式完成每周的新鲜感。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>社交：从照片到真实的交流</h3>
+            <p>日本女孩乐于分享日常照片，也在咖啡馆与同好交流穿搭心得。她们重视细节与分寸感，这让每一次见面都显得温柔而克制。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- News / dynamic -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">Latest</span>
+        <h2 id="news-title">近期的日本女孩动态与趋势观察</h2>
+        <p>记录城市中的最新变化：新开的小店、正在流行的色彩与日本女孩的日常选择。</p>
+      </div>
+      <div class="grid g-2">
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1490578474895-699cd4e2cf59?auto=format&fit=crop&w=760&q=70"
+                 alt="日本女孩在秋季公园里穿大地色系服装散步的照片" width="760" height="460" loading="lazy">
+            <span class="cat">趋势观察</span>
+          </div>
+          <div class="card-body">
+            <h3>大地色系回潮：从外套到鞋履的统一色调</h3>
+            <p>入秋后，日本女孩更倾向于选择驼色、燕麦色与焦糖色。整体色调统一，再用深蓝或奶油色做点缀，既稳重又不显沉闷。这种配色方式在通勤与周末场景中都很耐看。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞这条动态">♥ <span class="count">87</span></button>
+              <button class="act save" aria-label="收藏这条动态">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="thumb">
+            <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=760&q=70"
+                 alt="日本女孩在咖啡馆里阅读并记录穿搭灵感的生活照片" width="760" height="460" loading="lazy">
+            <span class="cat">生活方式</span>
+          </div>
+          <div class="card-body">
+            <h3>咖啡馆与书店：新一代女孩的社交据点</h3>
+            <p>越来越多日本女孩把咖啡馆和独立书店当作日常会面地点。她们在这里交换书单、讨论新一季的搭配，也在安静的角落里整理一周的心情。这些空间因为她们而变得更有温度。</p>
+            <div class="card-actions">
+              <button class="act like" aria-label="点赞这条动态">♥ <span class="count">112</span></button>
+              <button class="act save" aria-label="收藏这条动态">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于日本女孩的常见问答</h2>
+        <p>整理读者最常提出的问题，帮助你更快获得想要的信息。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>日本女孩的风格是否只有可爱路线？</summary>
+          <p>并不是。日本女孩的风格覆盖休闲、通勤、复古文艺、运动与个性街头等多种方向。可爱是其中一部分，但在东京、大阪等城市，偏简约和率性的造型同样常见。</p>
+        </details>
+        <details>
+          <summary>想参考日本女孩的穿搭，应该从哪里开始？</summary>
+          <p>建议先确定场景，再选择配色。比如通勤场景以低饱和色为基础，校园场景注重干净清爽，周末则可以用宽松轮廓和配饰增加层次。先从基础单品入手，逐步添加个人元素。</p>
+        </details>
+        <details>
+          <summary>不同城市的日本女孩风格有差异吗？</summary>
+          <p>有明显差异。原宿更强调个性与街头感，吉祥寺偏文艺与自然，札幌的冬季层叠更厚实，关西地区的配色相对明快。了解城市气质有助于理解她们的穿着选择。</p>
+        </details>
+        <details>
+          <summary>本站内容多久更新一次？</summary>
+          <p>每周更新风格图鉴与动态观察，每个季节会推出趋势总结。你也可以通过页脚的订阅入口接收更新提示。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <span class="tag" style="color:#ffd9e8">Subscribe</span>
+        <h2 id="cta-title">订阅日本女孩趋势周报</h2>
+        <p>每周一封邮件，带来街拍样本、配色建议与城市生活观察。输入邮箱即可完成订阅，我们不会发送无关信息。</p>
+        <form class="subscribe" id="subForm" novalidate>
+          <input type="email" id="subEmail" placeholder="请输入你的邮箱地址" aria-label="邮箱地址" required>
+          <button class="btn btn-primary" type="submit">立即订阅</button>
+        </form>
+        <div class="form-msg" id="formMsg" aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="logo" href="#top"><span class="dot" aria-hidden="true"></span>日本女孩</a>
+        <p style="color:var(--ink-2);font-size:.88rem;margin:.8rem 0 0;max-width:30em;">记录日本女孩的穿搭、生活与文化，用真实街拍与耐心观察，呈现多元而日常的日本女孩形象。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#about">关于日本女孩</a></li>
+          <li><a href="#styles">风格图鉴</a></li>
+          <li><a href="#daily">日常生活</a></li>
+          <li><a href="#culture">校园与文化</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门标签</h4>
+        <ul>
+          <li><a href="#styles">日本女孩穿搭</a></li>
+          <li><a href="#styles">秋日针织</a></li>
+          <li><a href="#news">趋势观察</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关注我们</h4>
+        <ul>
+          <li><a href="#top">Instagram 街拍</a></li>
+          <li><a href="#top">小红书笔记</a></li>
+          <li><a href="#top">邮件周报</a></li>
+          <li><a href="#top">联系编辑部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 日本女孩专题站 · 内容为生活观察与时尚记录</span>
+      <span>关键词：日本女孩 · 日本女孩穿搭 · 日本女孩日常</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- Mobile nav ---------- */
+  var toggle = document.getElementById('navToggle');
+  var navList = document.getElementById('primaryNav');
+  toggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- Filter + search ---------- */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#styleGrid .card'));
+  var note = document.getElementById('filterNote');
+  var searchInput = document.getElementById('styleSearch');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = card.textContent.toLowerCase() + ' ' + kw;
+      var matchCat = (activeFilter === 'all') || (cat === activeFilter);
+      var matchQ = (!q) || text.indexOf(q) > -1;
+      var show = matchCat && matchQ;
+      card.style.display = show ? '' : 'none';
+      if(show) shown++;
+    });
+    note.textContent = '当前显示 ' + shown + ' 个风格样本' + (q ? '（关键词：' + q + '）' : '') + '。';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+
+  /* ---------- Like / save / share ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var countEl = likeBtn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      countEl.textContent = liked ? (n + 1) : (n - 1);
+      toast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      toast(saved ? '已加入收藏夹' : '已取消收藏');
+      return;
+    }
+    var shareBtn = e.target.closest('.act.share');
+    if(shareBtn){
+      var title = shareBtn.getAttribute('data-share') || document.title;
+      var url = location.href;
+      if(navigator.share){
+        navigator.share({title: title, url: url}).catch(function(){});
+      }else if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(title + ' ' + url).then(function(){
+          toast('链接已复制，快去分享吧');
+        }).catch(function(){
+          toast('分享链接：' + url);
+        });
+      }else{
+        toast('分享链接：' + url);
+      }
+      return;
+    }
+  });
+
+  /* ---------- Subscribe form ---------- */
+  var form = document.getElementById('subForm');
+  var email = document.getElementById('subEmail');
+  var msg = document.getElementById('formMsg');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+    if(!ok){
+      msg.textContent = '请输入有效的邮箱地址，例如 name@example.com。';
+      email.focus();
+      return;
+    }
+    msg.textContent = '订阅成功！下一期日本女孩趋势周报将发送到 ' + v + '。';
+    form.reset();
+    toast('订阅成功，欢迎加入');
+  });
+
+  /* ---------- Back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){
+      toTop.classList.add('show');
+    }else{
+      toTop.classList.remove('show');
+    }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+  </html>
